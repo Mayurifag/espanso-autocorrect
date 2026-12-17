@@ -32,6 +32,7 @@ matches:
   - trigger: cypher
     replace: cipher
     propagate_case: true
+    word: true
   - trigger: consice
     replace: concise
     propagate_case: true
@@ -408,7 +409,7 @@ matches:
     replace: sign
     propagate_case: true
     word: true
-  - trigger: signirure
+  - triggers: [signirure, signiture]
     replace: signature
     propagate_case: true
     word: true
@@ -560,10 +561,6 @@ matches:
     replace: halt
     propagate_case: true
     word: true
-  - trigger: signiture
-    replace: signature
-    propagate_case: true
-    word: true
   - trigger: signitures
     replace: signatures
     propagate_case: true
@@ -596,15 +593,7 @@ matches:
     replace: converter
     propagate_case: true
     word: true
-  - trigger: overridding
-    replace: overriding
-    propagate_case: true
-    word: true
-  - trigger: overiding
-    replace: overriding
-    propagate_case: true
-    word: true
-  - trigger: overidding
+  - triggers: [overridding, overiding, overidding]
     replace: overriding
     propagate_case: true
     word: true
@@ -770,7 +759,7 @@ matches:
   - trigger: lunimance
     replace: luminescence
     word: true
-  - trigger: appropriatley
+  - triggers: [appropriatley, appropriatly]
     replace: appropriately
     word: true
   - trigger: consistenctcy
@@ -796,9 +785,6 @@ matches:
     word: true
   - trigger: securly
     replace: securely
-    word: true
-  - trigger: appropriatly
-    replace: appropriately
     word: true
   - trigger: privilage
     replace: privilege
